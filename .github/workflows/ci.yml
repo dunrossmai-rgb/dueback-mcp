@@ -39,6 +39,7 @@ jobs:
             --exclude '^(vscode|cursor):'
             --exclude 'insiders\.vscode\.dev/redirect'
             --exclude 'cursor\.com/en/install-mcp'
+            --exclude 'cursor\.com/deeplink'
             --exclude 'security/advisories'
             './**/*.md'
           fail: true
