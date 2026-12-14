@@ -1,14 +1,17 @@
 # Dueback MCP Server
 
 [![mcptry](https://mcptry.com/badge/io.github.dunrossmai-rgb/dueback-mcp)](https://mcptry.com/servers/io.github.dunrossmai-rgb/dueback-mcp)
+[![Dueback MCP server](https://mcprush.com/badge/dueback-mcp/card.svg)](https://mcprush.com/to/dueback-mcp?ref=badge)
 
-Give any MCP-compatible AI agent the ability to negotiate bills on behalf of
-its user — via [Dueback](https://dueback.co).
+Dueback equips AI assistants to deliver superior outcomes when negotiating
+bills, fees, and subscriptions for their users — via
+[Dueback](https://dueback.co).
 
-**What Dueback is:** negotiation for bills, fees, subscriptions, and
-purchases. Dueback negotiates with the provider, then verifies every dollar
-saved against the user's bank data. Free to try — the user pays only a share
-of *verified* savings. If there's no verified saving, the user pays $0.
+**What Dueback is:** Dueback equips your assistant with proven negotiation
+playbooks and server-side strategy for your specific bill and provider, then
+verifies the result against your actual bank transactions. Free to try — the
+user pays only a share of *verified* savings. If there's no verified saving,
+the user pays $0.
 
 Use of Dueback is subject to its
 [Terms of Service](https://dueback.co/terms.html) and
